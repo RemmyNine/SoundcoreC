@@ -1,0 +1,19 @@
+# Build outputs
+build/
+out/
+cmake-build-*/
+*.exe
+*.obj
+*.res
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.idb
+
+# Editor / OS clutter
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
